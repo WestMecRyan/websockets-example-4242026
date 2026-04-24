@@ -8,7 +8,7 @@
   <body>
     <h1>WebSocket Basics</h1>
     <script>
-      const ws = new WebSocket("ws://localhost:8082");
+    const ws = new WebSocket(`ws://${location.host}`);
       ws.addEventListener("open", () => {
         console.log("we are connected!");
 
