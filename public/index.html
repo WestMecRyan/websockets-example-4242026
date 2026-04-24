@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebSocket Hangman</title>
+  <style>
+    body {
+      font-family: monospace;
+      max-width: 640px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: #f9f9f9;
+      color: #222;
+    }
+    h1 { margin-bottom: 0.5rem; }
+    #hangman {
+      white-space: pre;
+      font-size: 1.1rem;
+      line-height: 1.3;
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 0.5rem 1rem;
+      display: inline-block;
+    }
+    #word {
+      font-size: 2rem;
+      letter-spacing: 0.6rem;
+      margin: 1rem 0;
+    }
+    #status { font-weight: bold; margin: 0.5rem 0; min-height: 1.4rem; }
+    #guessed { color: #666; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    #players { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+    #controls { margin-top: 1rem; }
+    #controls button {
+      margin: 0.2rem;
+      padding: 0.4rem 0.7rem;
+      font-size: 1rem;
+      font-family: monospace;
+      cursor: pointer;
+      border: 1px solid #999;
+      background: #fff;
+      border-radius: 3px;
+    }
+    #controls button:disabled { opacity: 0.3; cursor: default; }
+    #controls button:hover:not(:disabled) { background: #eee; }
+    #reset-btn {
+      display: block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      font-family: monospace;
+      cursor: pointer;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 3px;
+    }
+    #reset-btn:hover { background: #555; }
+  </style>
+</head>
+<body>
+  <h1>Hangman</h1>
+  <div id="game">
+    <pre id="hangman"></pre>
+    <div id="players"></div>
+    <div id="word"></div>
+    <div id="guessed"></div>
+    <div id="status"></div>
+  </div>
+  <div id="controls"></div>
+  <script type="module" src="/client.js"></script>
+</body>
+</html>
